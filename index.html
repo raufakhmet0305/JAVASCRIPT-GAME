@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>2D Танчики</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="ui">
+    <div id="scoreboard">
+      <div>Счёт: <span id="score">0</span></div>
+      <div>Рекорд: <span id="highscore">0</span></div>
+    </div>
+    <div id="player-health">
+      <div>Здоровье:</div>
+      <div class="bar">
+        <div id="player-health-bar"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="canvas-wrap">
+    <canvas id="gameCanvas" width="800" height="800"></canvas>
+  </div>
+
+  <div id="help">
+    WASD. СТРЕЛКИ  — движение · ЛКМ — стрелять · Рестарт — R
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
